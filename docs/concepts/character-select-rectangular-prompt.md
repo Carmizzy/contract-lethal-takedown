@@ -1,0 +1,13 @@
+# Character Select render — rectangular roster revision
+
+Requested by the user on October 7, 2026. This is a visual proposal; runtime menu code is unchanged by this render request.
+
+Built-in image-generation edit using the user's annotated screen as the reference.
+
+## Final prompt
+
+Use case: precise-object-edit / game UI mockup. Create a clean, polished 16:9 render of the character select screen in the latest annotated screenshot, implementing the user's annotations, with NO annotation scribbles and NO Windows title bar. Keep the existing dark navy tactical grid/map aesthetic and the same pixel-art Irwin Steve character, including his straight diagonal didgeridoo strapped across his back. Apply ALL six layout edits: 1) Replace ALL FOUR diamond portrait slots with upright RECTANGLES, arranged as two columns of two, with no diamond outlines behind them. Left column Hunters, right column Targets. Irwin is selected in the upper-left rectangle with a cyan outline and small '1P'; the other three rectangles show a restrained silhouette and 'LOCKED'. 2) Move the large full-body character preview into the far-left vertical region indicated in blue, entirely separate from the roster. Put a subtle translucent neutral GRAY rectangular backing panel behind him, with the tactical grid faintly visible through it. Fit his entire hat, straight instrument, knife and boots inside the preview; no overlap with title or roster. Keep his name and AUSTRALIA / OUTBACK COMBAT / HUNTER beneath the preview. 3) Add a readable green 'HUNTERS' heading centered above the left roster column. 4) Add a readable red 'TARGETS' heading centered above the right roster column. 5) Remove the subtitle 'CONTRACT: LETHAL TAKEDOWN' entirely. 6) Lower the main title panel slightly relative to the original and center 'CHARACTER SELECT' both horizontally and vertically within it, with balanced empty margins. Retain right-side FIELD DOSSIER, IRWIN STEVE, ALIGNMENT: ANTIHERO, BOWIE KNIFE, THROWING KNIVES, DIDGERIDOO, and 'SOME THINGS DESERVE TO BE HUNTED.' Keep footer 'D-PAD / STICK: SELECT', 'A: CONFIRM', 'B: BACK'. Keep small upper corner terminal labels. Maintain clear gutters and excellent legibility; no intersecting slots or overlapping text. This is a single finished flat game screen render, not a photograph of a monitor. Preserve Irwin's established identity and pixel-art appearance; do not add characters, weapons or additional UI features.
+
+## Cleanup edit
+
+Remove only the purple annotation outline around the CHARACTER SELECT title panel; retain the navy panel and centered text. Preserve the entire revised layout, character, straight didgeridoo, translucent gray preview panel, rectangular roster slots, green HUNTERS, red TARGETS, all text and pixel art.

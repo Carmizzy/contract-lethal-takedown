@@ -1,0 +1,9 @@
+{
+  "character_id": "irwin_steve",
+  "stance": "res://assets/irwin/stance.png",
+  "portrait_source": "res://assets/irwin/stance.png",
+  "frame_count": 1,
+  "source": "user Irwin-Steve.Character-Concept-Art.png",
+  "preparation": "image-generation reference derivation, transparent background pass and straight diagonal didgeridoo edit using user geometry/harness references",
+  "limitations": "One stance frame with code-driven presentation; unique attack/movement frames are pending."
+}
